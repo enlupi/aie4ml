@@ -1,0 +1,14 @@
+[aie4ml] Searching for a 'resource' design within 140 AIE tiles; this can take a minute...
+REFUSED/FAILED: ConfigRefused choose_parallelism (resource, MaxTiles=140): no design resolves within the tile budget: every design takes at least 218 tiles for its kernels, and fills at least 360 of the array's 144 with those its input buffers reserve.
+  inproj_aie: 1 option(s) refused: inproj_aie: cas_num=1 x cas_length=2 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  inproj_aie: 1 option(s) refused: inproj_aie: cas_num=1 x cas_length=3 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  inproj_aie: 1 option(s) refused: inproj_aie: cas_num=1 x cas_length=4 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_q_aie: 8 option(s) refused: b0_ln1_ln: shard exceeds memtile out-port limit 8.
+  b0_h0_q_aie: 3 option(s) refused: b0_h0_q_aie: cas_num=1 x cas_length=3 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_q_aie: 3 option(s) refused: b0_h0_q_aie: cas_num=1 x cas_length=5 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_k_aie: 8 option(s) refused: b0_ln1_ln: shard exceeds memtile out-port limit 8.
+  b0_h0_k_aie: 3 option(s) refused: b0_h0_k_aie: cas_num=1 x cas_length=3 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_k_aie: 3 option(s) refused: b0_h0_k_aie: cas_num=1 x cas_length=5 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_v_aie: 8 option(s) refused: b0_ln1_ln: shard exceeds memtile out-port limit 8.
+  b0_h0_v_aie: 3 option(s) refused: b0_h0_v_aie: cas_num=1 x cas_length=3 does not tile it under the 'inner' contract: a slice would end mid-word, or a tile would overflow a memory bank.
+  b0_h0_v_aie: 3 option(s)

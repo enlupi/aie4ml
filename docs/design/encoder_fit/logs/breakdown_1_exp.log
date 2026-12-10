@@ -1,0 +1,18 @@
+[aie4ml] Searching for a 'resource' design within 140 AIE tiles; this can take a minute...
+UserWarning: x_q: inproj_aie pads its inner axis of 4 to 16 in tile memory, relying on that memory being cleared at load; an inner axis of 16 needs no padding.
+[aie4ml] Design found: 57 AIE tiles, the best of 1 built.
+planned in 170s; optimizer: {'tiles': 57, 'memtile_legs': 6, 'designs_tried': 1}
+  dense:aie      ops= 26 tiles= 27 (cas_num, cas_length)=[(1, 1), (2, 1)]
+  attention      ops=  8 tiles=  8 (cas_num, cas_length)=[(1, 1)]
+  dense:out_aie  ops=  1 tiles=  8 (cas_num, cas_length)=[(1, 8)]
+  add            ops=  2 tiles=  4 (cas_num, cas_length)=[(2, 1)]
+  dense:fc1_aie  ops=  1 tiles=  4 (cas_num, cas_length)=[(4, 1)]
+  dense:fc2_aie  ops=  1 tiles=  4 (cas_num, cas_length)=[(1, 4)]
+  layer_norm     ops=  2 tiles=  2 (cas_num, cas_length)=[(1, 1)]
+  concat (no kernel) ops=  1 tiles=  0 (cas_num, cas_length)=[]
+projections found for b0_h0_attn_aie : ['k', 'q', 'v']
+  head node built: True
+  variant AttentionOpImplVariant matches: False
+  variant AttentionBiasOpImplVariant matches: False
+  variant AttentionHeadOpImplVariant matches: False
+  variant AttentionHeadBiasOpImplVariant matches: False
